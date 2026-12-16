@@ -144,7 +144,7 @@ export default function NewPage() {
 
       if (result.ok) {
         const productId = result.item._id;
-        embedSingleProduct(productId).catch(err => {
+        embedSingleProduct(productId, accessToken).catch(err => {
           console.error('단일 상품 임베딩 실패:', err);
         });
         alert('상품이 성공적으로 등록되었습니다! 🎉');
